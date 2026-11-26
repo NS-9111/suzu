@@ -34,6 +34,10 @@ designs = {
    ja="万年亀", en="Mannen Kame",
    mja="「鶴は千年、亀は万年」と言われる、長寿の縁起物です。",
    men='"Cranes live a thousand years, turtles ten thousand" — a classic symbol of long life.'),
+ "hitsuji": dict(id=21496356, v="1795683497-4000x4000", h="a417ca38784da60d28550adf6051b12ffb05e08e",
+   ja="福未", en="Fuku Hitsuji",
+   mja="2027年の干支・未。羊は群れで穏やかに暮らすことから、家族の安泰や平和の象徴と言われます。",
+   men="The sheep, zodiac animal of 2027. Living peacefully in flocks, it is said to symbolize a safe, harmonious home."),
  "usagi": dict(id=21412580, v="1795075160-4000x4000", h="2ea78f39e6b47911c57358157013dc7c7e3ae77f",
    ja="からくり兎", en="Karakuri Usagi",
    mja="『古事記』の因幡の白兎は、大国主神と八上姫の縁を結んだとされ、縁結びの縁起物とされます。跳ねる姿から「飛躍」の象徴とも言われます。",
@@ -47,15 +51,16 @@ sections = [
    dict(ja="合格・必勝・出世", en="Success & advancement", items=["daruma","taka","usagi"]),
    dict(ja="健康・長寿", en="Health & longevity", items=["kame"]),
    dict(ja="縁結び", en="Good relationships", items=["usagi"]),
+   dict(ja="家内安全", en="A safe, happy home", items=["hitsuji"]),
  ]),
  dict(key="gift", ja="贈る相手で選ぶ", en="Choose by occasion", groups=[
    dict(ja="開店・開業のお祝いに", en="Opening a shop or business", items=["kitsune","sensu"]),
    dict(ja="受験生へ", en="For students facing exams", items=["daruma","taka"]),
-   dict(ja="お正月・新年に", en="New Year", items=["taka","shishi","daruma"]),
+   dict(ja="お正月・新年に", en="New Year", items=["hitsuji","taka","shishi"]),
    dict(ja="長寿のお祝いに", en="For longevity celebrations", items=["kame"]),
  ]),
  dict(key="season", ja="季節で選ぶ", en="Choose by season", groups=[
-   dict(ja="冬・お正月", en="Winter & New Year", items=["taka","shishi","daruma"]),
+   dict(ja="冬・お正月", en="Winter & New Year", items=["hitsuji","taka","shishi"]),
  ]),
 ]
 for k,d in designs.items():
