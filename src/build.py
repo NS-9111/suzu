@@ -38,6 +38,10 @@ designs = {
    ja="福未", en="Fuku Hitsuji",
    mja="2027年の干支・未。羊は群れで穏やかに暮らすことから、家族の安泰や平和の象徴と言われます。",
    men="The sheep, zodiac animal of 2027. Living peacefully in flocks, it is said to symbolize a safe, harmonious home."),
+ "takarabune": dict(id=21496410, v="1795683910-4000x4000", h="ff1c5c62f2c22d6d1e52ac0d57ec049679eba6cd",
+   ja="宝船", en="Takarabune",
+   mja="七福神が乗るとされる宝船。お正月に宝船の絵を枕の下に入れて寝ると、よい初夢が見られると言われています。",
+   men="The treasure ship of the Seven Lucky Gods. A picture of it under your pillow is said to bring a lucky first dream of the year."),
  "usagi": dict(id=21412580, v="1795075160-4000x4000", h="2ea78f39e6b47911c57358157013dc7c7e3ae77f",
    ja="からくり兎", en="Karakuri Usagi",
    mja="『古事記』の因幡の白兎は、大国主神と八上姫の縁を結んだとされ、縁結びの縁起物とされます。跳ねる姿から「飛躍」の象徴とも言われます。",
@@ -61,6 +65,7 @@ sections = [
  ]),
  dict(key="season", ja="季節で選ぶ", en="Choose by season", groups=[
    dict(ja="冬・お正月", en="Winter & New Year", items=["hitsuji","taka","shishi"]),
+   dict(ja="初夢の縁起物", en="Lucky first dream", items=["takarabune","taka","sensu"]),
  ]),
 ]
 for k,d in designs.items():
