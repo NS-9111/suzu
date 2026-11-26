@@ -176,7 +176,9 @@
     ],
     "art_path": "tengu.png",
     "art_scale": 1.0,
-    "source_notes": ["説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"],
+    "source_notes": [
+      "説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"
+    ],
     "review_status": "approved_2026-11-19"
   },
   "kame": {
@@ -197,7 +199,9 @@
     ],
     "art_path": "kame.png",
     "art_scale": 1.0,
-    "source_notes": ["説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"],
+    "source_notes": [
+      "説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"
+    ],
     "review_status": "approved_2026-11-19"
   },
   "usagi": {
@@ -219,7 +223,60 @@
     ],
     "art_path": "usagi.png",
     "art_scale": 1.0,
-    "source_notes": ["説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"],
+    "source_notes": [
+      "説明は src/build.py の mja / men（社長指定文面）と同一。改行のみ調整。"
+    ],
     "review_status": "approved_2026-11-19"
+  },
+  "hitsuji": {
+    "id": "WM-032",
+    "suzuri_material_id": 21496356,
+    "title_ja": "福未",
+    "title_en": "FUKU HITSUJI",
+    "keyword_ja": "家族安泰",
+    "keyword_en": "Peace at Home",
+    "body_ja": [
+      "2027年の干支、未（ひつじ）。",
+      "群れで穏やかに暮らす羊は、",
+      "家族の安泰や平和の象徴と言われます。"
+    ],
+    "body_en": [
+      "The sheep, zodiac animal of 2027.",
+      "Living calmly in flocks, it is said",
+      "to stand for a peaceful, happy home."
+    ],
+    "art_path": "hitsuji.png",
+    "art_scale": 1.0,
+    "product_title_en": "Fuku Hitsuji – Japanese Zodiac Sheep 2027 Sticker",
+    "source_notes": [
+      "未＝家族安泰・平和（群れで暮らすことから）：一般的な干支解説（fun-japan 等）。一次資料は未確認のため『と言われます』と表記"
+    ],
+    "review_status": "claude_checked_2026-11-26（別AIの確認は未実施）"
+  },
+  "takarabune": {
+    "id": "WM-030",
+    "suzuri_material_id": 21496410,
+    "title_ja": "宝船",
+    "title_en": "TAKARABUNE",
+    "keyword_ja": "初夢の縁起物",
+    "keyword_en": "A Lucky First Dream",
+    "body_ja": [
+      "七福神と宝物を乗せた縁起の船。",
+      "絵を枕の下に入れて眠ると、",
+      "よい初夢が見られると言われます。"
+    ],
+    "body_en": [
+      "A treasure ship of the Seven Lucky Gods.",
+      "Slip its picture under your pillow",
+      "for a lucky first dream of the year."
+    ],
+    "art_path": "takarabune.png",
+    "art_scale": 1.0,
+    "product_title_en": "Takarabune – Japanese Treasure Ship Sticker",
+    "source_notes": [
+      "宝船の絵を枕の下に入れて吉夢を願う風習（室町時代から）、七福神が乗る絵柄：imidas『宝船』（年中行事）",
+      "七福神＋宝船の正月飾り：ボストン美術館 収蔵品解説"
+    ],
+    "review_status": "claude_checked_2026-11-26（別AIの確認は未実施）"
   }
 }
